@@ -1,0 +1,127 @@
+:root {
+  --bg-color: #f8f9fa;
+  --text-color: #2e7d32;
+  --card-bg: #ffffff;
+  --btn-on: #4caf50;
+  --btn-off: #e57373;
+}
+
+body.dark-mode {
+  --bg-color: #1e1e1e;
+  --text-color: #c8e6c9;
+  --card-bg: #2c2c2c;
+  --btn-on: #66bb6a;
+  --btn-off: #ef5350;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #81c784, #43a047);
+  color: white;
+  border-radius: 0 0 30px 30px;
+}
+
+.subtitle {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.mode-btn {
+  margin-top: 10px;
+  background: white;
+  color: #2e7d32;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.status-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.status-card {
+  background: var(--card-bg);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+  border-radius: 15px;
+  width: 220px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.status-card:hover {
+  transform: translateY(-3px);
+}
+
+.value {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 10px 0 0;
+}
+
+.status-on { color: #4caf50; }
+.status-off { color: #e57373; }
+
+.chart-section {
+  height: 260px;
+  background: var(--card-bg);
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.control-section {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn-on, .btn-off {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-on { background-color: var(--btn-on); }
+.btn-off { background-color: var(--btn-off); }
+
+.btn-on:hover, .btn-off:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+  color: var(--text-color);
+  opacity: 0.8;
+}
